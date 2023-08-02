@@ -24,7 +24,7 @@ Content-Type: application/json
 | key | integer | YES | oauth得到的key |
 | translate_id | string | YES | 請求SN |
 | item_id | integer | YES | 儲值品項 |
-| datetime | integer | YES | unix time，5分鐘內驗證完成有效 |
+| time | integer | YES | unix time，5分鐘內驗證完成有效 |
 
 #### *RESPONSE:*
 
@@ -36,4 +36,4 @@ Content-Type: application/json
 | ----- | ----- | ----- |
 | code | integer |  |
 | expire_at | integer | oauth key逾時的時間 |
-| datetime | integer | unix time |
+| time | integer | unix time |
