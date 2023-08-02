@@ -9,6 +9,7 @@ Content-Type: application/json
 | 0 | 正確回傳 |
 | -1 | 格式不正確 |
 | -2 | key逾時 |
+| -3 | 查無此品項 |
 
 ## 1. Deposit API
 #### *URL*
