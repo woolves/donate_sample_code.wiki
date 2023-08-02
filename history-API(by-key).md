@@ -15,16 +15,15 @@ Content-Type: application/json
 ## 1. OAuth API
 #### *URL*
 ```
-[GET] /game/login/url
+[GET] /deposit/history/url
 ```
 
 #### *REQUEST:*
 
 | 參數名稱 | 資料型態 | 必填 | 說明 |
 | ----- | ----- | ----- |----- |
-| user_id | integer | YES | 直播主ID |
-| request_sn | string | YES | 請求SN |
-| datetime | integer | YES | unix time，5分鐘內驗證完成有效 |
+| translate_id | string | YES | 儲值ID |
+| time | integer | YES | unix time |
 
 #### *RESPONSE:*
 
@@ -34,6 +33,9 @@ Content-Type: application/json
 
 | 參數名稱 | 資料型態 | 說明 |
 | ----- | ----- | ----- |
-| code | int | <li>1: 成功</li><li>-1: 錯誤</li><li>-2: 群組url名稱不存在</li> |
-| key | string | 授權key，用於後續API交互，生成後3小時內有效，有儲值行為會自動延長時間 |
-| datetime | integer | YES | unix time，5分鐘內驗證完成有效 |
+| code | integer |  |
+| translate_id | string | 儲值ID |
+| currency | string | twd: 台幣; usd: 美金 |
+| credit | decimal(10,2) | 儲值金額 |
+| deposit_time | string | unix time，儲值時間 |
+| time | integer | YES | unix time，5分鐘內驗證完成有效 |
