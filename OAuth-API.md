@@ -23,7 +23,7 @@ Content-Type: application/json
 | ----- | ----- | ----- |----- |
 | user_id | integer | YES | 直播主ID |
 | request_sn | string | YES | 請求SN |
-| datetime | integer | YES | unix time，5分鐘內驗證完成有效 |
+| time | integer | YES | unix time，5分鐘內驗證完成有效 |
 
 #### *RESPONSE:*
 
@@ -35,4 +35,4 @@ Content-Type: application/json
 | ----- | ----- | ----- |
 | code | int | <li>1: 成功</li><li>-1: 錯誤</li><li>-2: 群組url名稱不存在</li> |
 | key | string | 授權key，用於後續API交互，生成後3小時內有效，有儲值行為會自動延長時間 |
-| datetime | integer | YES | unix time，5分鐘內驗證完成有效 |
+| time | integer | YES | unix time，5分鐘內驗證完成有效 |
