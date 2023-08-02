@@ -11,7 +11,7 @@ Content-Type: application/json
 | -2 | 逾時 |
 | -3 | 帳號或密碼不正確 |
 
-## 0. OAuth API
+## 1. OAuth API
 #### *URL*
 ```
 [GET] /game/login/url
