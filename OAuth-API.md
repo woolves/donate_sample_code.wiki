@@ -21,8 +21,7 @@ Content-Type: application/json
 
 | 參數名稱 | 資料型態 | 必填 | 說明 |
 | ----- | ----- | ----- |----- |
-| user_id | integer | YES | 直播主ID |
-| request_sn | string | YES | 請求SN |
+| return_url | string | YES | 回傳網址 |
 | time | integer | YES | unix time，5分鐘內驗證完成有效 |
 
 #### *RESPONSE:*
